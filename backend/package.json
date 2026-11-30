@@ -1,0 +1,12 @@
+{
+  "name": "html2media-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "ffmpeg-static": "^5.2.0",
+    "playwright": "^1.51.1"
+  }
+}
